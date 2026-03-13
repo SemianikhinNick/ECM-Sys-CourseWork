@@ -131,7 +131,7 @@ const CreateDocument = (props) => {
           headers: {
             Accept: "application/json",
             Authorization:
-              "OAuth y0_AgAAAABayuhWAADLWwAAAADo0RvM41k3u0BhR6mN3XCknNuNexsU6Fw",
+              "ТВОЙ КЛЮЧ",
           },
         }
       );
@@ -349,3 +349,4 @@ const CreateDocument = (props) => {
 };
 
 export default CreateDocument;
+
